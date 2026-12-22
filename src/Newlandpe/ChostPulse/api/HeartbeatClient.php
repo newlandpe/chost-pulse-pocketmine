@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\api;
+namespace Newlandpe\ChostPulse\api;
 
 class HeartbeatClient {
     

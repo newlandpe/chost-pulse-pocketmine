@@ -16,8 +16,8 @@
             <directory suffix=".php">src</directory>
         </include>
         <exclude>
-            <directory>src/ChernegaSergiy/ChostPulse/task</directory>
-            <file>src/ChernegaSergiy/ChostPulse/Main.php</file>
+            <directory>src/Newlandpe/ChostPulse/task</directory>
+            <file>src/Newlandpe/ChostPulse/Main.php</file>
         </exclude>
     </source>
 </phpunit>

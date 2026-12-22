@@ -1,5 +1,5 @@
 {
-    "name": "chernegasergiy/chostpulse",
+    "name": "newlandpe/chostpulse",
     "description": "Decentralized server monitoring via Cloudflare Workers",
     "type": "library",
     "license": "LicenseRef-CSSM-Unlimited-2.0",
@@ -17,12 +17,12 @@
     },
     "autoload": {
         "psr-4": {
-            "ChernegaSergiy\\ChostPulse\\": "src/ChernegaSergiy/ChostPulse/"
+            "Newlandpe\\ChostPulse\\": "src/Newlandpe/ChostPulse/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "ChernegaSergiy\\ChostPulse\\Tests\\": "tests/"
+            "Newlandpe\\ChostPulse\\Tests\\": "tests/"
         }
     }
 }

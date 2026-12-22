@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\Tests\security;
+namespace Newlandpe\ChostPulse\Tests\security;
 
-use ChernegaSergiy\ChostPulse\security\TokenGenerator;
+use Newlandpe\ChostPulse\security\TokenGenerator;
 use PHPUnit\Framework\TestCase;
 
 class TokenGeneratorTest extends TestCase

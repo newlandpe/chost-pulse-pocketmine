@@ -1,7 +1,7 @@
 name: ChostPulse
 version: 1.0.0
 api: 5.30.0
-main: ChernegaSergiy\ChostPulse\Main
+main: Newlandpe\ChostPulse\Main
 author: ChernegaSergiy
 description: Decentralized server monitoring via Cloudflare Workers
 website: https://github.com/newlandpe/chost-pulse-pocketmine

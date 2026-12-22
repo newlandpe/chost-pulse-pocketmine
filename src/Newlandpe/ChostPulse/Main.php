@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse;
+namespace Newlandpe\ChostPulse;
 
-use ChernegaSergiy\ChostPulse\api\BadgeUrlGenerator;
-use ChernegaSergiy\ChostPulse\api\HeartbeatClient;
-use ChernegaSergiy\ChostPulse\security\KeyValidator;
-use ChernegaSergiy\ChostPulse\security\TokenGenerator;
-use ChernegaSergiy\ChostPulse\task\HeartbeatTask;
-use ChernegaSergiy\ChostPulse\task\StatsCollector;
+use Newlandpe\ChostPulse\api\BadgeUrlGenerator;
+use Newlandpe\ChostPulse\api\HeartbeatClient;
+use Newlandpe\ChostPulse\security\KeyValidator;
+use Newlandpe\ChostPulse\security\TokenGenerator;
+use Newlandpe\ChostPulse\task\HeartbeatTask;
+use Newlandpe\ChostPulse\task\StatsCollector;
 use pocketmine\plugin\PluginBase;
 use pocketmine\scheduler\ClosureTask;
 

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\Tests\api;
+namespace Newlandpe\ChostPulse\Tests\api;
 
-use ChernegaSergiy\ChostPulse\api\BadgeUrlGenerator;
+use Newlandpe\ChostPulse\api\BadgeUrlGenerator;
 use PHPUnit\Framework\TestCase;
 
 class BadgeUrlGeneratorTest extends TestCase

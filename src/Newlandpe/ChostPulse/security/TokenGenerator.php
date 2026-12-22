@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\security;
+namespace Newlandpe\ChostPulse\security;
 
 class TokenGenerator {
     

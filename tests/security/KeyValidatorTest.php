@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\Tests\security;
+namespace Newlandpe\ChostPulse\Tests\security;
 
-use ChernegaSergiy\ChostPulse\security\KeyValidator;
+use Newlandpe\ChostPulse\security\KeyValidator;
 use PHPUnit\Framework\TestCase;
 
 class KeyValidatorTest extends TestCase

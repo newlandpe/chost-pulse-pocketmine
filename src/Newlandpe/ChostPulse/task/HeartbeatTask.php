@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\ChostPulse\task;
+namespace Newlandpe\ChostPulse\task;
 
 use pocketmine\scheduler\AsyncTask;
 use pocketmine\Server;
