@@ -16,6 +16,8 @@ ChostPulse is a high-performance telemetry bridge for PocketMine-MP servers that
 
 ## Installation
 
+**Requirements:** PocketMine-MP API `5.30.0` or higher (`plugin.yml`).
+
 Follow these quick steps to get the telemetry bridge running on your server:
 
 1. Download the latest `ChostPulse.phar` from the official releases page.
@@ -29,7 +31,7 @@ Follow these quick steps to get the telemetry bridge running on your server:
 
 ## Configuration
 
-Edit `plugins/ChostPulse/config.yml`:
+Edit `plugin_data/ChostPulse/config.yml`:
 
 ```yaml
 # Auto-generated secret token (DO NOT SHARE)
@@ -74,7 +76,14 @@ Status:   https://your-domain.com/api/badge?id=srv_pub_xxx&type=status
 Players:  https://your-domain.com/api/badge?id=srv_pub_xxx&type=players
 TPS:      https://your-domain.com/api/badge?id=srv_pub_xxx&type=tps
 Software: https://your-domain.com/api/badge?id=srv_pub_xxx&type=software
+Version:  https://your-domain.com/api/badge?id=srv_pub_xxx&type=version
 ```
+
+### Permissions
+
+| Permission | Description | Default |
+| --- | --- | --- |
+| `chostpulse.admin` | Declared in `plugin.yml` for managing plugin configuration (currently unused — no in-game commands are registered). | `op` |
 
 ### Markdown Example
 
