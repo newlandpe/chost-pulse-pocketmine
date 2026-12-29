@@ -1,3 +1,5 @@
+<img src=".github/logo.png" align="right" width="128" alt="ChostPulse logo">
+
 # ChostPulse - PocketMine-MP Plugin
 
 [![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/chost-pulse-pocketmine/ChostPulse)](https://poggit.pmmp.io/ci/newlandpe/chost-pulse-pocketmine/ChostPulse)
